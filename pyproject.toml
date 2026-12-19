@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jp-invoice-check-mcp"
+version = "0.1.0"
+description = "MCP server: validate Japanese qualified invoices (適格請求書) offline — required fields, per-rate tax rounding, registration numbers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Tsunagumo" }]
+keywords = ["mcp", "invoice", "japan", "インボイス", "適格請求書", "消費税"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://tunagumo.com"
+Repository = "https://github.com/tsunagumo/jp-invoice-check-mcp"
+Issues = "https://github.com/tsunagumo/jp-invoice-check-mcp/issues"
+
+[project.scripts]
+jp-invoice-check = "jp_invoice_check.server:main"
+jp-invoice-check-mcp = "jp_invoice_check.server:main"
+
+[tool.setuptools]
+packages = ["jp_invoice_check"]

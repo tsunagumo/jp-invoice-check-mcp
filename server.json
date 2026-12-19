@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tunagumo/jp-invoice-check",
+  "title": "日本のインボイス点検 (JP Invoice Check)",
+  "description": "Validate Japanese qualified invoices offline: required fields, per-rate tax rounding, T-numbers.",
+  "version": "0.1.0",
+  "websiteUrl": "https://tunagumo.com",
+  "repository": {
+    "url": "https://github.com/tsunagumo/jp-invoice-check-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "jp-invoice-check-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
